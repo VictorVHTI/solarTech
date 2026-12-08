@@ -230,6 +230,17 @@
 }
 .h-cta__title { font-size: clamp(1.8rem, 3.6vw, 2.75rem); font-weight: 800; max-width: 20ch; letter-spacing: -.02em; }
 
+/* Variante alta: deja ver más la foto de fondo (p. ej. proyectos-realizados) */
+.h-cta--tall {
+  min-height: clamp(440px, 75vh, 720px);
+  display: flex;
+  align-items: flex-end;
+}
+.h-cta--tall .h-cta__inner { width: 100%; }
+.h-cta--tall::before {
+  background: linear-gradient(0deg, rgba(10, 23, 38, .9) 0%, rgba(10, 23, 38, .35) 45%, rgba(10, 23, 38, .1) 100%);
+}
+
 
 /* ============================================================
    FOOTER
